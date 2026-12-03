@@ -1,0 +1,133 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #22252a;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.caixa-cofre {
+  background-color: #2f343b;
+  padding: 30px;
+  border-radius: 10px;
+  border: 3px solid #4a5058;
+  text-align: center;
+  width: 340px;
+  transition: 0.4s;
+}
+
+/* Muda a cor da caixa quando abre */
+.caixa-cofre.aberto {
+  border-color: #28a745;
+  background-color: #233829;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+#imagem-cofre {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  margin: 15px 0;
+  transition: transform 0.5s;
+}
+
+/* Animação simples ao abrir */
+.girar {
+  transform: scale(1.1) rotate(5deg);
+}
+
+#info-tentativas {
+  font-weight: bold;
+  padding: 6px;
+  border-radius: 5px;
+}
+
+/* Alerta visual quando restam 2 tentativas */
+.alerta {
+  background-color: #dc3545;
+  color: white;
+}
+
+.area-input {
+  margin: 15px 0;
+}
+
+input {
+  padding: 10px;
+  width: 90px;
+  font-size: 16px;
+  text-align: center;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+
+#btn-reiniciar {
+  background-color: #555b64;
+  margin-top: 10px;
+  width: 100%;
+}
+
+#btn-reiniciar:hover {
+  background-color: #41464d;
+}
+
+#mensagem {
+  font-size: 17px;
+  font-weight: bold;
+  min-height: 24px;
+  margin: 15px 0;
+}
+
+/* Tela suspensa na frente de tudo */
+#overview {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.conteudo-overview {
+  background-color: #2f343b;
+  padding: 30px;
+  border-radius: 10px;
+  border: 2px solid #28a745;
+  text-align: center;
+  width: 300px;
+}
+
+.conteudo-overview button {
+  background-color: #28a745;
+  margin-top: 15px;
+}

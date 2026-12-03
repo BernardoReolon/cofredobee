@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cofre Secreto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="caixa-cofre" id="caixa">
+    <h1>Cofre Secreto</h1>
+    <p>Adivinhe a senha entre 1 e 50</p>
+
+    <img id="imagem-cofre" src="imagens/cofre-fechado.png" alt="Cofre bloqueado">
+
+    <p id="info-tentativas">Tentativas restantes: 7</p>
+
+    <div class="area-input">
+      <input type="number" id="campo-numero" min="1" max="50" placeholder="1 a 50">
+      <button id="btn-abrir" onclick="tentarAbrir()">Abrir Cofre</button>
+    </div>
+
+    <p id="mensagem">Digite um número para começar.</p>
+
+    <button id="btn-reiniciar" onclick="reiniciarJogo()">Reiniciar</button>
+  </div>
+
+  <!-- Caixa suspensa (overview) -->
+  <div id="overview">
+    <div class="conteudo-overview">
+      <h2 id="titulo-overview">Cofre desbloqueado!</h2>
+      <p id="texto-overview"></p>
+      <button onclick="reiniciarJogo()">Jogar novamente</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
